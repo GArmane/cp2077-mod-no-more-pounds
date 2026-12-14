@@ -1,6 +1,6 @@
 module NoMorePounds.Tooltips
 
-import NoMorePounds.ConversionUtils.FormatToKilograms
+import NoMorePounds.ConversionUtils.{FormatToKilograms, PoundsToKilograms}
 
 @wrapMethod(CyberdeckTooltip)
 protected func UpdateWeight(weight: Float) -> Void {
@@ -32,6 +32,40 @@ private func UpdateWeightVisibility(data: wref<UIInventoryItem>) -> Void {
 public func Update(data: ref<MinimalItemTooltipData>) -> Void {
     wrappedMethod(data);
     inkTextRef.SetText(this.m_weightText, FormatToKilograms(data.weight));
+}
+
+@wrapMethod(ItemTooltipStatController)
+public func SetData(data: wref<UIInventoryItemStat>) -> Void {
+    wrappedMethod(data);
+    if Equals(data.Type, gamedataStatType.CarryCapacity) {
+        let text: String = FormatToKilograms(data.Value);
+        if data.GetProperties().DisplayPlus() {
+            let sign: String = "";
+            if data.Value < 0.0 {
+                sign = "-";
+            } else {
+                sign = "+";
+            }
+            text = s"\(sign)\(text)";
+        }
+        inkTextRef.SetText(this.m_statValue, text);
+    }
+}
+
+@wrapMethod(ItemTooltipStatController)
+public func SetData(data: wref<UIInventoryItemStat>, comparisonData: wref<UIInventoryItemStatComparison>) -> Void {
+    wrappedMethod(data, comparisonData);
+    if IsDefined(comparisonData) && Equals(data.Type, gamedataStatType.CarryCapacity) {
+        let properties: wref<UIItemStatProperties> = data.GetProperties();
+        this.UpdateComparedValue(
+            RoundMath(PoundsToKilograms(comparisonData.Value)),
+            properties.DisplayPercent(),
+            properties.DisplayPlus(),
+            properties.InMeters(),
+            properties.InSeconds(),
+            properties.InSpeed()
+        );
+    }
 }
 
 @wrapMethod(NewItemTooltipBottomModule)

@@ -15,7 +15,7 @@ public final func CompileScannerChunks() -> Bool {
                 .VehicleUIData()
                 .Horsepower();
             let horsepowerChunk = new ScannerVehicleHorsepower();
-			horsepowerChunk.Set(RoundMath(HorsepowerToKilowatts(HorsepowerToKilowatts(vehicle_horsepower))));
+			horsepowerChunk.Set(RoundMath(HorsepowerToKilowatts(vehicle_horsepower)));
 
             // Update power.
             let scannerBlackboard: wref<IBlackboard> = GameInstance

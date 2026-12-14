@@ -18,5 +18,9 @@ public func FormatToKilograms(pounds: Float) -> String {
 public func FormatCarryCapacity(currentPounds: Float, maxPounds: Float) -> String {
     let current: Float = PoundsToKilograms(currentPounds);
     let max: Float = PoundsToKilograms(maxPounds);
-    return s"\(FloatToStringPrec(current, 1)) / \(FloatToStringPrec(max, 1)) kg"
+    return s"\(FloatToStringPrec(current, 2)) / \(FloatToStringPrec(max, 2)) kg";
+}
+
+public func FormatCarryCapacity(currentPounds: Float, maxPounds: Int32) -> String {
+    return FormatCarryCapacity(currentPounds, Cast<Float>(maxPounds));
 }

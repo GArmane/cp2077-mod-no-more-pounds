@@ -39,14 +39,8 @@ public func SetData(data: wref<UIInventoryItemStat>) -> Void {
     wrappedMethod(data);
     if Equals(data.Type, gamedataStatType.CarryCapacity) {
         let text: String = FormatToKilograms(data.Value);
-        if data.GetProperties().DisplayPlus() {
-            let sign: String = "";
-            if data.Value < 0.0 {
-                sign = "-";
-            } else {
-                sign = "+";
-            }
-            text = s"\(sign)\(text)";
+        if data.GetProperties().DisplayPlus() && data.Value >= 0.0 {
+            text = s"+\(text)";
         }
         inkTextRef.SetText(this.m_statValue, text);
     }

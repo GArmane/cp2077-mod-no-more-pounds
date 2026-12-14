@@ -1,10 +1,7 @@
 // Vehicle scanner tooltip.
 module NoMorePounds.ScannerVehiclePower
 
-public func HorsepowerToKilowatts(hp: Float) -> Float {
-    // Conversion factor: 1 HP = 0.7457 kW
-    return hp * 0.7457;
-}
+import NoMorePounds.ConversionUtils.HorsepowerToKilowatts
 
 @wrapMethod(VehicleObject)
 public final func CompileScannerChunks() -> Bool {

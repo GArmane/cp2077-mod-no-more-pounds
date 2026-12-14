@@ -4,7 +4,6 @@ import NoMorePounds.ConversionUtils.FormatCarryCapacity
 
 @wrapMethod(VendorHubMenuGameController)
 protected cb func OnPlayerWeightUpdated(value: Float) -> Bool {
-    let result: Bool = ;
     if wrappedMethod(value) {
         let capacity: Float = GameInstance
             .GetStatsSystem(this.m_player.GetGame())

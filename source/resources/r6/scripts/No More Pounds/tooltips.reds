@@ -1,6 +1,6 @@
 module NoMorePounds.Tooltips
 
-import NoMorePounds.WeightUtils.FormatToKilograms
+import NoMorePounds.ConversionUtils.FormatToKilograms
 
 @wrapMethod(CyberdeckTooltip)
 protected func UpdateWeight(weight: Float) -> Void {

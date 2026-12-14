@@ -1,17 +1,18 @@
 Screens with weight in pounds
-    (ALMOST) Inventory, top bar.
-    Inventory, item preview.
-    Inventory, backpack, item preview.
-    (ALMOST) Looting ground, item preview.
-    Looting body, item preview.
-    Buy/Sell, item preview.
-    Buy/Sell, top bar.
     Stats, others, carrying capacity.
     Passives, Solo, 5 and 25.
     Cyberware, Titanium Bones.
     Cyberware, bonuses.
+    Stash.
+    (DONE) Buy/Sell, item preview.
+    (DONE) Buy/Sell, top bar.
+    (DONE) Inventory, item preview.
+    (DONE) Inventory, backpack, item preview.
+    (DONE) Looting ground, item preview.
+    (DONE) Looting body, item preview.
+    (DONE) Inventory, top bar.
     (DONE) Scanner, vehicles.
-    (Done) Scanner, vehicles, horsepower.
+    (DONE) Scanner, vehicles, horsepower.
 
 Perks/Passives to change
     Headhunter 40

@@ -2,8 +2,9 @@ Screens with weight in pounds
     Stats, others, carrying capacity.
     Passives, Solo, 5 and 25.
     Cyberware, Titanium Bones.
-    Cyberware, bonuses.
     Stash.
+    Ripperdoc, trade.
+    (DONE) Cyberware, bonuses.
     (DONE) Buy/Sell, item preview.
     (DONE) Buy/Sell, top bar.
     (DONE) Inventory, item preview.

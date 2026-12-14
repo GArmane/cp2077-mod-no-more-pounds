@@ -1,6 +1,9 @@
 // Shared conversion functions.
 module NoMorePounds.ConversionUtils
 
+// TODO: Make it configurable
+public static func PRECISION() -> Int32 = 2;
+
 public func HorsepowerToKilowatts(hp: Float) -> Float {
     // Conversion factor: 1 HP = 0.7457 kW
     return hp * 0.7457;
@@ -12,13 +15,13 @@ public func PoundsToKilograms(pounds: Float) -> Float {
 }
 
 public func FormatToKilograms(pounds: Float) -> String {
-    return s"\(FloatToStringPrec(PoundsToKilograms(pounds), 1)) kg";
+    return s"\(FloatToStringPrec(PoundsToKilograms(pounds), PRECISION())) kg";
 }
 
 public func FormatCarryCapacity(currentPounds: Float, maxPounds: Float) -> String {
     let current: Float = PoundsToKilograms(currentPounds);
     let max: Float = PoundsToKilograms(maxPounds);
-    return s"\(FloatToStringPrec(current, 2)) / \(FloatToStringPrec(max, 2)) kg";
+    return s"\(FloatToStringPrec(current, PRECISION())) / \(FloatToStringPrec(max, PRECISION())) kg";
 }
 
 public func FormatCarryCapacity(currentPounds: Float, maxPounds: Int32) -> String {

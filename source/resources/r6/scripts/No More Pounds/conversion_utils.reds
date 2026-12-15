@@ -3,15 +3,17 @@ module NoMorePounds.ConversionUtils
 
 // TODO: Make it configurable
 public static func PRECISION() -> Int32 = 2;
+// Conversion factor: 1 HP = 0.7457 kW
+public static func HP_TO_KW_FACTOR() -> Float = 0.74;
+// Conversion factor: 1 lb = 0.45359237 kg
+public static func LB_TO_KG_FACTOR() -> Float = 0.45;
 
 public func HorsepowerToKilowatts(hp: Float) -> Float {
-    // Conversion factor: 1 HP = 0.7457 kW
-    return hp * 0.7457;
+    return hp * HP_TO_KW_FACTOR();
 }
 
 public func PoundsToKilograms(pounds: Float) -> Float {
-    // Conversion factor: 1 lb = 0.45359237 kg
-    return pounds * 0.45359237;
+    return pounds * LB_TO_KG_FACTOR();
 }
 
 public func FormatToKilograms(pounds: Float) -> String {

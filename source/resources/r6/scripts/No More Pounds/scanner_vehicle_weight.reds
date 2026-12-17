@@ -2,7 +2,7 @@
 module NoMorePounds.ScannerVehicleWeight
 
 @wrapMethod(VehicleObject)
-public final func CompileScannerChunks() -> Bool {
+public func CompileScannerChunks() -> Bool {
     if wrappedMethod() {
         // Weight conversion.
         let massChunk: ref<ScannerVehicleMass>;

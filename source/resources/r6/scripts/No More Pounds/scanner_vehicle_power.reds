@@ -4,7 +4,7 @@ module NoMorePounds.ScannerVehiclePower
 import NoMorePounds.ConversionUtils.HorsepowerToKilowatts
 
 @wrapMethod(VehicleObject)
-public final func CompileScannerChunks() -> Bool {
+public func CompileScannerChunks() -> Bool {
     if wrappedMethod() {
         if this == (this as CarObject) || this == (this as BikeObject) {
             // Convert HP to kW

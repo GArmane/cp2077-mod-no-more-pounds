@@ -15,7 +15,7 @@ native func Trace() -> Void
 native func TraceToString() -> String
 
 
-public static func LogWidgetTree(channel: CName, widget: wref<inkCompoundWidget>, opt props: Bool, opt indent: String) {
+public func LogWidgetTree(channel: CName, widget: wref<inkCompoundWidget>, opt props: Bool, opt indent: String) {
     let i = 0;
 
     if StrLen(indent) == 0 {
@@ -23,7 +23,6 @@ public static func LogWidgetTree(channel: CName, widget: wref<inkCompoundWidget>
     }
     while i < widget.GetNumChildren() {
       let child: wref<inkWidget> = widget.GetWidget(i);
-      let compChild = child as inkCompoundWidget;
 
       LogChannel(channel, s"\(indent)|-- \(child.GetName()) - \(child.GetClassName())");
       if props {

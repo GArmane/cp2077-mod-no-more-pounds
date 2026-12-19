@@ -1,0 +1,34 @@
+# Ajax X-MOD2 (Assault Rifle Uncommon)
+Price.m1klos_Ajax_XMOD2:
+  $type: gamedataConstantStatModifier_Record
+  value: 8600 # 150000
+  modifierType: Additive
+  statType: BaseStats.Price
+
+# Copperhead X-MOD2 (Assault Rifle Uncommon)
+Price.m1klos_Copperhead_XMOD2:
+  $type: gamedataConstantStatModifier_Record
+  value: 7200 # 150000
+  modifierType: Additive
+  statType: BaseStats.Price
+
+# Carnage X-MOD2 (Shotgun Uncommon)
+Price.m1klos_Carnage_XMOD2:
+  $type: gamedataConstantStatModifier_Record
+  value: 4200 # 65000
+  modifierType: Additive
+  statType: BaseStats.Price
+
+# Nue X-MOD2 (Handgun Uncommon)
+Price.m1klos_Nue_XMOD2:
+  $type: gamedataConstantStatModifier_Record
+  value: 3800 # 80000
+  modifierType: Additive
+  statType: BaseStats.Price
+
+# Satara X-MOD2 (Tech Shotgun Uncommon)
+Price.m1klos_Satara_XMOD2:
+  $type: gamedataConstantStatModifier_Record
+  value: 9500 # 200000
+  modifierType: Additive
+  statType: BaseStats.Price

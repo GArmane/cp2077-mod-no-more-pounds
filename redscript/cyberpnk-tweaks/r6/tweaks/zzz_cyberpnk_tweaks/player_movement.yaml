@@ -1,0 +1,34 @@
+# Values from SmoothMovement, tweaked for a more grounded movement style.
+# Value after shebang are the original.
+PlayerLocomotion.player_locomotion_data_sprint_inline2.value: 16 # 32
+PlayerLocomotion.player_locomotion_data_sprint_inline3.value: 16 # 32
+PlayerLocomotion.player_locomotion_data_sprint_inline4.value: 24 # 48
+PlayerLocomotion.player_locomotion_data_sprint_inline5.value: -0.1 # -0.2
+
+PlayerLocomotion.player_locomotion_data_stand_inline2.value: 16 # 32
+PlayerLocomotion.player_locomotion_data_stand_inline3.value: 16 # 32
+PlayerLocomotion.player_locomotion_data_stand_inline4.value: 24 # 48
+PlayerLocomotion.player_locomotion_data_stand_inline5.value: -0.35 # -0.7
+
+PlayerLocomotion.player_locomotion_data_crouch_inline2.value: 16 # 32
+PlayerLocomotion.player_locomotion_data_crouch_inline3.value: 16 # 32
+PlayerLocomotion.player_locomotion_data_crouch_inline4.value: 24 # 48
+PlayerLocomotion.player_locomotion_data_crouch_inline5.value: -0.35 # -0.7
+
+PlayerLocomotion.player_locomotion_data_aimWalk_inline2.value: 16 # 32
+PlayerLocomotion.player_locomotion_data_aimWalk_inline3.value: 16 # 32
+PlayerLocomotion.player_locomotion_data_aimWalk_inline4.value: 24 # 48
+PlayerLocomotion.player_locomotion_data_aimWalk_inline5.value: -0.35 # -0.7
+
+PlayerLocomotion.player_locomotion_data_CrouchSprint_inline2.value: 16 # 32
+PlayerLocomotion.player_locomotion_data_CrouchSprint_inline3.value: 16 # 32
+PlayerLocomotion.player_locomotion_data_CrouchSprint_inline4.value: 24 # 48
+PlayerLocomotion.player_locomotion_data_CrouchSprint_inline5.value: -0.1 # -0.2
+
+playerStateMachineLocomotion.sprint.imperfectTurn: true
+playerStateMachineLocomotion.stand.imperfectTurn: true
+playerStateMachineLocomotion.crouch.imperfectTurn: true
+playerStateMachineLocomotion.aimWalk.imperfectTurn: true
+playerStateMachineLocomotion.crouchSprint.imperfectTurn: true
+
+fppCameraParamSets.Slide.headingLocked: false

@@ -1,0 +1,85 @@
+Trash_HpMultiplier:
+    $type: gamedataConstantStatModifier_Record
+    value: 0.42
+    modifierType: Multiplier
+    statType: BaseStats.Health
+
+Weak_HpMultiplier:
+    $type: gamedataConstantStatModifier_Record
+    value: 0.46
+    modifierType: Multiplier
+    statType: BaseStats.Health
+
+Normal_HpMultiplier:
+    $type: gamedataConstantStatModifier_Record
+    value: 0.9
+    modifierType: Multiplier
+    statType: BaseStats.Health
+
+Rare_HpMultiplier:
+    $type: gamedataConstantStatModifier_Record
+    value: 2.0
+    modifierType: Multiplier
+    statType: BaseStats.Health
+
+Elite_HpMultiplier:
+    $type: gamedataConstantStatModifier_Record
+    value: 1.67
+    modifierType: Multiplier
+    statType: BaseStats.Health
+
+MaxTac_HpMultiplier:
+    $type: gamedataConstantStatModifier_Record
+    value: 1.15
+    modifierType: Multiplier
+    statType: BaseStats.Health
+
+Boss_HpMultiplier:
+    $type: gamedataConstantStatModifier_Record
+    value: 1.25
+    modifierType: Multiplier
+    statType: BaseStats.Health
+
+Android_HpMultiplier:
+    $type: gamedataConstantStatModifier_Record
+    value: 1.5
+    modifierType: Multiplier
+    statType: BaseStats.Health
+
+#  Security Turret
+Devices.SecurityTurret_inline3.value: 1.25	                    # Hp | MULT | VANILLA = 0.85
+
+#  Mech
+Character.Mech_Primary_Stat_ModGroup_inline1.value: 2.5	        # Hp      | MULT | VANILLA = 2.0
+Character.Mech_Primary_Stat_ModGroup_inline4.value: 2.0	        # Limb Hp | MULT | VANILLA = 1.5
+
+#  Drone
+Character.Drone_Primary_Stat_ModGroup_inline1.value: 1.25	    # Hp | MULT | VANILLA = 0.5
+Character.Drone_Big_Primary_Stat_ModGroup_inline1.value: 1.15	# Hp | MULT | VANILLA = 0.9
+
+#	Some Scripted Enemies
+NPCStatPreset.MuchLowerHealth_inline0.value: 0.225               # Hp | MULT | VANILLA = 0.295
+
+NPCRarity.Trash.statModifiers:
+- !append-once Trash_HpMultiplier
+
+NPCRarity.Weak.statModifiers:
+- !append-once Weak_HpMultiplier
+
+NPCRarity.Normal.statModifiers:
+- !append-once Normal_HpMultiplier
+
+NPCRarity.Rare.statModifiers:
+- !append-once Rare_HpMultiplier
+
+NPCRarity.Elite.statModifiers:
+- !append-once Elite_HpMultiplier
+
+NPCRarity.MaxTac.statModifiers:
+- !append-once MaxTac_HpMultiplier
+
+NPCRarity.Boss.statModifiers:
+- !append-once Boss_HpMultiplier
+
+Character.Android_Primary_Stat_ModGroup.statModifiers:
+- !append-once Android_HpMultiplier

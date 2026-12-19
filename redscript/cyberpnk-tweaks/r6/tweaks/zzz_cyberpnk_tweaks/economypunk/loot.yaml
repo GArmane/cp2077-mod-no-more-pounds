@@ -1,0 +1,10 @@
+# [ EDIT THE VALUES ON THE LEFT | VANILLA VALUES ARE ON THE RIGHT ] #
+#AMMO
+Ammo.HandicapHandgunAmmoPreset.handicapMinQty: 0                        # 90	 | Handgun Min, Handicap System
+Ammo.HandicapHandgunAmmoPreset.handicapMaxQty: 0                        # 150	 | Handgun Max, Handicap System
+Ammo.HandicapShotgunAmmoPreset.handicapMinQty: 0                        # 75	 | Shotgun Min, Handicap System
+Ammo.HandicapShotgunAmmoPreset.handicapMaxQty: 0                        # 125    | Shotgun Max, Handicap System
+Ammo.HandicapRifleAmmoPreset.handicapMinQty: 0                          # 90	 | Rifle Min, Handicap System
+Ammo.HandicapRifleAmmoPreset.handicapMaxQty: 0                          # 150	 | Rifle Max, Handicap System
+Ammo.HandicapSniperRifleAmmoPreset.handicapMinQty: 0                    # 40	 | Sniper Min, Handicap System
+Ammo.HandicapSniperRifleAmmoPreset.handicapMaxQty: 0                    # 80	 | Sniper Max, Handicap System

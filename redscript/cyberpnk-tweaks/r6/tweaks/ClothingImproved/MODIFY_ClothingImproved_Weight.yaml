@@ -1,0 +1,52 @@
+# [ EDIT THE VALUES ON THE LEFT | VANILLA VALUES ARE ON THE RIGHT ] #
+CLOTHING WEIGHT:
+Items.HeadClothingBase_inline3.value: 0.2           # HEAD | 0.2
+Items.FaceClothingBase_inline3.value: 0.1           # FACE | 0.1
+Items.InnerChestClothingBase_inline3.value: 0.6     # INNER TORSO | 0.6
+Items.OuterChestClothingBase_inline3.value: 0.5     # OUTER TORSO | 0.5
+Items.LegClothingBase_inline3.value: 0.2            # LEG  | 0.2
+Items.FootClothingBase_inline4.value: 0.3           # FOOT | 0.3
+
+Items.TankTop_inline0.value: 0.3                    # Tank Top | 0.3
+Items.EmptySlotsTankTop_inline0.value: 0.3          # Tank Top | 0.3
+Items.Undershirt_inline0.value: 0.3                 # Undershirt | 0.3
+Items.EmptySlotsUndershirt_inline0.value: 0.3       # Undershirt | 0.3
+Items.LooseShirt_inline0.value: 1.1                 # Loose Shirt | 1.1
+Items.EmptySlotsLooseShirt_inline0.value: 1.1       # Loose Shirt | 1.1
+Items.Shirt_inline0.value: 0.3                      # Shirt | 0.3
+Items.EmptySlotsShirt_inline0.value: 0.3            # Shirt | 0.3
+Items.TShirt_inline0.value: 0.3                     # T-Shirt  | 0.3
+Items.EmptySlotsTShirt_inline0.value: 0.3           # T-Shirt  | 0.3
+Items.FormalShirt_inline0.value: 0.3                # Formal Shirt | 0.3
+Items.EmptySlotsFormalShirt_inline0.value: 0.3      # Formal Shirt | 0.3
+Items.TightJumpsuit_inline0.value: 0.3              # Tight Jumpsuit | 0.3
+Items.EmptySlotsTightJumpsuit_inline0.value: 0.3    # Tight Jumpsuit | 0.3
+
+Items.Jacket_inline0.value: 2.5                     # Jacket | 2.5
+Items.EmptySlotsJacket_inline0.value: 2.5           # Jacket | 2.5
+Items.FormalJacket_inline0.value: 1.9               # Formal Jacket | 1.9
+Items.EmptySlotsFormalJacket_inline0.value: 1.9     # Formal Jacket | 1.9
+Items.Vest_inline0.value: 2.3                       # Vest | 2.3
+Items.EmptySlotsVest_inline0.value: 2.3             # Vest | 2.3
+Items.Coat_inline0.value: 1.9                       # Coat | 1.9
+Items.EmptySlotsCoat_inline0.value: 1.9             # Coat | 1.9
+Items.Dress_inline0.value: 1.3                      # Dress | 1.3
+Items.EmptySlotsDress_inline0.value: 1.3            # Dress | 1.3
+Items.Jumpsuit_inline0.value: 1.1                   # Jumpsuit | 1.1
+Items.EmptySlotsJumpsuit_inline0.value: 1.1         # Jumpsuit | 1.1
+
+Items.Pants_inline0.value: 0.5                      # Pants | 0.5
+Items.EmptySlotsPants_inline0.value: 0.5            # Pants | 0.5
+Items.FormalPants_inline0.value: 0.5                # Formal Pants | 0.5
+Items.EmptySlotsFormalPants_inline0.value: 0.5      # Formal Pants | 0.5
+Items.Shorts_inline0.value: 0.2                     # Shorts | 0.2
+Items.EmptySlotsShorts_inline0.value: 0.2           # Shorts | 0.2
+Items.Skirt_inline0.value: 0.2                      # Skirt | 0.2
+Items.EmptySlotsSkirt_inline0.value: 0.2            # Skirt | 0.2
+
+Items.CasualShoes_inline0.value: 0.2                # Shoes | 0.2
+Items.EmptySlotsCasualShoes_inline0.value: 0.2      # Shoes | 0.2
+Items.FormalShoes_inline0.value: 0.2                # Formal Shoes | 0.2
+Items.EmptySlotsFormalShoes_inline0.value: 0.2      # Formal Shoes | 0.2
+Items.Boots_inline0.value: 0.2                      # Boots | 0.2
+Items.EmptySlotsBoots_inline0.value: 0.2            # Boots | 0.2
